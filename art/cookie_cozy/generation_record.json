@@ -1,0 +1,14 @@
+{
+  "provider": "Tripo Studio",
+  "task_id": "6c4eeb09-1de4-4293-b030-126a55da1167",
+  "url": "https://studio.tripo3d.ai/ru/workspace/generate/6c4eeb09-1de4-4293-b030-126a55da1167",
+  "credits_used": 60,
+  "source_triangles": 29452,
+  "source_sha256": "4111a1d640f67cb38e4954aee70c0b5465c891fd7faf81a7e4fcf99c500ff418",
+  "source_bytes": 3707648,
+  "prompt": "One whole unopened traditional fortune cookie, cozy stylized 3D game prop. Thin baked wafer folded into a hollow semicircular pocket then bent once in the middle, two rounded pointed lobes, a deep center pinch and open underside. Soft rounded edges, warm honey-gold crust, cream highlights, subtle caramel toasted rims, sparse tiny baked freckles and fine restrained pores. Matte rough surface, gentle hand-painted color gradients, appetizing handmade bakery style. Exactly ONE cookie. No paper sticking out, face, eyes, plate, crumbs, accessories or background geometry. Not a croissant or heart biscuit. Single continuous mesh, single material, small texture details rather than geometric pores. Neutral material lighting without baked shadows. Clean silhouette visible from all sides, suitable for a cozy PC game.",
+  "preparation": "Blender background, laid flat, physical width 8cm, 1k baked colour, controlled matte roughness; normal map removed to avoid exaggerating low-poly facets; two cut shells; 40-triangle convex-lobe pile proxy.",
+  "sound_provider": "SYNTX.AI",
+  "sound_status": "not generated; documented sound generator is in @syntxaibot; Telegram network access declined. No alternative Telegram surface attempted.",
+  "integrated": false
+}

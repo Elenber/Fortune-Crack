@@ -1,0 +1,12 @@
+Use Suno Sounds; One-Shot, not Loop. Generate separate pairs for comparison; do not batch many cracks into a long music track.
+
+A — main cookie crack
+Close-miked dry foley of ONE thin baked fortune-cookie wafer gently snapped into two halves by hand. A crisp delicate initial crack, followed by a short warm papery crunchy crumble and a few tiny crumbs settling. Appetizing, tactile, cozy bakery ASMR, soft and satisfying rather than sharp or startling. One isolated action, immediate onset, very short natural decay, about 0.35 seconds. Dry studio recording. No voice, no chewing, no breathing, no music, no rhythm, no reverb, no cinematic impact, no glass or wood breaking.
+
+B — softer alternate
+ONE small crisp fortune cookie wafer cracking with a slightly softer double micro-crunch and fine crumb texture. Intimate dry close-miked bakery foley, cozy and warm, about 0.3 seconds, isolated one-shot. No speech, no mouth sounds, no music, no ringing, no harsh high-frequency spike, no long ambience.
+
+C — stronger alternate
+ONE slightly thicker fortune cookie snapped by hand: a gentle low body tick beneath a clear baked-wafer crunch, then a small cascade of crumbs. Satisfying warm cozy ASMR, controlled dynamics, about 0.45 seconds, dry isolated one-shot. No explosion, no glass, no music, no voice, no chewing, no reverb.
+
+Export originals before editing. Prepare 3-5 selected variations, mono PCM WAV, 48kHz, 16-bit; trim leading silence and tails, tiny fade at each edge, peak ceiling -3dBFS. Audition at the game's actual low playback volume and in repeated bursts. Reject clicks, musical tones, excessive brightness, accidental mouth sounds and long silent padding.

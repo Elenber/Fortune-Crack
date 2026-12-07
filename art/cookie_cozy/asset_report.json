@@ -1,0 +1,45 @@
+{
+  "source_task": "6c4eeb09-1de4-4293-b030-126a55da1167",
+  "assets": [
+    {
+      "file": "fortune_cookie_cozy.glb",
+      "triangles": 1500,
+      "bytes": 112356,
+      "blender_dimensions_m": [
+        0.08012208342552185,
+        0.05954033136367798,
+        0.024756241589784622
+      ]
+    },
+    {
+      "file": "cookie_half_left.glb",
+      "triangles": 1036,
+      "bytes": 95712,
+      "blender_dimensions_m": [
+        0.040025871247053146,
+        0.059491969645023346,
+        0.024756241589784622
+      ]
+    },
+    {
+      "file": "cookie_half_right.glb",
+      "triangles": 688,
+      "bytes": 78388,
+      "blender_dimensions_m": [
+        0.040096212178468704,
+        0.057356588542461395,
+        0.024664416909217834
+      ]
+    },
+    {
+      "file": "fortune_cookie_pile_lod.glb",
+      "triangles": 40,
+      "bytes": 2064,
+      "blender_dimensions_m": [
+        0.07919162511825562,
+        0.06177365034818649,
+        0.024752235040068626
+      ]
+    }
+  ]
+}
